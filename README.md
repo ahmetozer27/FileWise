@@ -33,8 +33,8 @@ project_root/
 1. Projeyi klonlayın:
 
 ```bash
-git clone https://github.com/kullaniciadi/file-structure-analyzer.git
-cd file-structure-analyzer
+git clone https://github.com/ahmetozer27/FileWise.git
+cd FileWise
 ```
 
 2. Gerekli bağımlılıkları yükleyin:
