@@ -1,0 +1,173 @@
+{
+    "creation_date": "2025-08-07 14:29:28",
+    "total_files": 9,
+    "total_bytes": 689626,
+    "size_type": "bytes",
+    "file_type_summary": {
+        ".jpeg": {
+            "count": 4,
+            "size": 599490
+        },
+        ".jpg": {
+            "count": 2,
+            "size": 8856
+        },
+        ".png": {
+            "count": 2,
+            "size": 79396
+        },
+        ".lnk": {
+            "count": 1,
+            "size": 1884
+        }
+    },
+    "disk_usage": {
+        "disk": "C:",
+        "total": 510232883200,
+        "used": 454428372992,
+        "free": 55804510208
+    },
+    "directory_tree": {
+        "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü/": {
+            "Images/": {
+                ".jpeg/": {
+                    ".jpeg": {
+                        "files": [
+                            {
+                                "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\Images\\.jpeg\\WhatsApp Image 2022-05-27 at 13.22.11 (1).jpeg",
+                                "size": 136517,
+                                "permissions": {
+                                    "readable": true,
+                                    "writable": true,
+                                    "executable": false
+                                },
+                                "hash": "1783ae059a9243760eb1973f978e0c73582c1e03a333e7b807591455bacd1d2d"
+                            },
+                            {
+                                "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\Images\\.jpeg\\WhatsApp Image 2022-05-27 at 13.22.11.jpeg",
+                                "size": 163228,
+                                "permissions": {
+                                    "readable": true,
+                                    "writable": true,
+                                    "executable": false
+                                },
+                                "hash": "a8efcf4f0a2d1df321739376af1e24e20d723f5f070334961e8334edd71c3f00"
+                            }
+                        ],
+                        "count": 2
+                    }
+                },
+                ".jpg/": {
+                    ".jpg": {
+                        "files": [
+                            {
+                                "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\Images\\.jpg\\305733294_1454390224982456_4882700263406493478_n.jpg",
+                                "size": 4428,
+                                "permissions": {
+                                    "readable": true,
+                                    "writable": true,
+                                    "executable": false
+                                },
+                                "hash": "2297c8787d278e02b6ca89eb254c397e7016ad12ecfd1e0fa406c6f1a975f3b7"
+                            }
+                        ],
+                        "count": 1
+                    }
+                },
+                ".png/": {
+                    ".png": {
+                        "files": [
+                            {
+                                "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\Images\\.png\\carlsen.png",
+                                "size": 39698,
+                                "permissions": {
+                                    "readable": true,
+                                    "writable": true,
+                                    "executable": false
+                                },
+                                "hash": "0ebb81034b6c5a3b8e0d061c57fb570dcef99d09fcd3f0a98976b5c7aa2809a1"
+                            }
+                        ],
+                        "count": 1
+                    }
+                }
+            },
+            "mradjuwa/": {
+                ".jpg": {
+                    "files": [
+                        {
+                            "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\mradjuwa\\305733294_1454390224982456_4882700263406493478_n.jpg",
+                            "size": 4428,
+                            "permissions": {
+                                "readable": true,
+                                "writable": true,
+                                "executable": false
+                            },
+                            "hash": "2297c8787d278e02b6ca89eb254c397e7016ad12ecfd1e0fa406c6f1a975f3b7"
+                        }
+                    ],
+                    "count": 1
+                },
+                ".png": {
+                    "files": [
+                        {
+                            "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\mradjuwa\\carlsen.png",
+                            "size": 39698,
+                            "permissions": {
+                                "readable": true,
+                                "writable": true,
+                                "executable": false
+                            },
+                            "hash": "0ebb81034b6c5a3b8e0d061c57fb570dcef99d09fcd3f0a98976b5c7aa2809a1"
+                        }
+                    ],
+                    "count": 1
+                },
+                ".jpeg": {
+                    "files": [
+                        {
+                            "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\mradjuwa\\WhatsApp Image 2022-05-27 at 13.22.11 (1).jpeg",
+                            "size": 136517,
+                            "permissions": {
+                                "readable": true,
+                                "writable": true,
+                                "executable": false
+                            },
+                            "hash": "1783ae059a9243760eb1973f978e0c73582c1e03a333e7b807591455bacd1d2d"
+                        },
+                        {
+                            "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\mradjuwa\\WhatsApp Image 2022-05-27 at 13.22.11.jpeg",
+                            "size": 163228,
+                            "permissions": {
+                                "readable": true,
+                                "writable": true,
+                                "executable": false
+                            },
+                            "hash": "a8efcf4f0a2d1df321739376af1e24e20d723f5f070334961e8334edd71c3f00"
+                        }
+                    ],
+                    "count": 2
+                }
+            },
+            "Shortcuts/": {
+                ".lnk/": {
+                    ".lnk": {
+                        "files": [
+                            {
+                                "file": "C:\\Users\\ahmet\\OneDrive\\Masaüstü\\test_klasörü\\Shortcuts\\.lnk\\Solid Edge 2025.lnk",
+                                "size": 1884,
+                                "permissions": {
+                                    "readable": true,
+                                    "writable": true,
+                                    "executable": false
+                                },
+                                "hash": "7f5f827f4aa64f5bf7ebefee7359b73417e6bc54a91bb0262297ce2f8bdf0f01"
+                            }
+                        ],
+                        "count": 1
+                    }
+                }
+            }
+        }
+    }
+}
